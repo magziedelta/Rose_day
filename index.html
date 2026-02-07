@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Find The Hidden Rose 🌹</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="screen active">
+    <h1>Preparing a surprise 🌹</h1>
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Start Screen -->
+  <div id="start" class="screen">
+    <h1>Find The Hidden Rose 🌹</h1>
+    <p>A small game made just for you 💖</p>
+    <button onclick="startGame()">Start Game</button>
+  </div>
+
+  <!-- Game Screen -->
+  <div id="game" class="screen">
+    <div class="top-bar">
+      <span>⏱ Time: <b id="time">30</b>s</span>
+      <span>⭐ Score: <b id="score">0</b></span>
+    </div>
+
+    <div id="game-area"></div>
+  </div>
+
+  <!-- Result Screen -->
+  <div id="result" class="screen">
+    <h1 id="result-title"></h1>
+    <p id="result-msg"></p>
+    <div id="rose-animation"></div>
+
+    <button onclick="restart()">Play Again</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
